@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="128" height="128">
+  <rect width="96" height="96" rx="27" fill="#195c46"/>
+  <path d="M48 12Q27 29 48 41Q69 29 48 12" fill="#f4b660"/>
+  <g fill="#fff9e7">
+    <path id="leaf" d="M22 28Q45 31 45 54Q23 51 22 28M19 51Q44 54 45 78Q20 72 19 51"/>
+    <use href="#leaf" transform="translate(96 0) scale(-1 1)"/>
+  </g>
+</svg>

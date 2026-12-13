@@ -1,0 +1,13 @@
+id: pinememo
+name: PineMemo
+name[zh]: 松忆
+version: 0.2.0
+icon: icon.png
+author: PineMemo
+desc: Field journal for PineaCAM
+desc[zh]: 离线记录人物、展品与灵感
+files:
+  - app.yaml
+  - main.py
+  - auto_shot.py
+  - icon.png
