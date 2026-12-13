@@ -2,9 +2,9 @@
 
 面向黑客松和展会的个人活动手记。用 **PineaCAM** 记下遇见的人、看过的展品和当时的灵感，回到电脑上按时间回顾、查找原话、跟进约定。
 
-[![点击观看松忆 PineMemo 逛展演示，时长 33.6 秒](docs/demo/PineMemo-cover.png)](https://raw.githubusercontent.com/TFboy1/PineMemo/main/docs/demo/PineMemo.mp4)
+[![点击下载松忆 PineMemo 逛展演示，时长 33.6 秒](docs/demo/PineMemo-cover.png)](https://github.com/TFboy1/PineMemo/raw/refs/heads/main/docs/demo/PineMemo.mp4?download=1)
 
-**[观看产品演示](https://raw.githubusercontent.com/TFboy1/PineMemo/main/docs/demo/PineMemo.mp4)** · [下载 MP4](https://github.com/TFboy1/PineMemo/raw/refs/heads/main/docs/demo/PineMemo.mp4?download=1) · 33.6 秒 · 1080p
+**[下载产品演示视频](https://github.com/TFboy1/PineMemo/raw/refs/heads/main/docs/demo/PineMemo.mp4?download=1)** · MP4 · 33.6 秒 · 1080p · 12.4 MB
 
 跟着一台巡检车，从点选「展品」、自动抓拍和筛选录音重点，一路看到每日复盘与 Markdown 导出。片中设备为三维模型，展品和录音时长为演示数据。
 
