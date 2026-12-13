@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0d211c">
+  <title>松忆 PineMemo · 逛展演示</title>
+  <style>
+    * { box-sizing: border-box }
+    body { margin: 0; min-height: 100svh; display: grid; place-items: center; background: #0d211c; color: #fff9e7; font: 16px/1.5 system-ui, sans-serif }
+    main { width: min(94vw, 1280px, calc((100svh - 140px) * 16 / 9)) }
+    header, footer { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 15px 0 }
+    h1 { display: flex; align-items: center; gap: 10px; font-size: clamp(17px, 3vw, 22px); margin: 0 }
+    a { color: #ffcc86; text-underline-offset: 4px; white-space: nowrap }
+    video { display: block; width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 12px }
+    footer { color: #bed3c8; font-size: 14px }
+    @media (max-height: 500px) and (orientation: landscape) {
+      main { width: min(100vw, calc(100svh * 16 / 9)) }
+      header, footer { display: none }
+      video { border-radius: 0 }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1><img src="pine.svg" width="36" height="36" alt="">松忆 PineMemo</h1>
+      <a href="https://github.com/TFboy1/PineMemo">返回 GitHub</a>
+    </header>
+    <video aria-label="松忆逛展演示，从自动抓拍到每日复盘" controls autoplay muted playsinline
+           poster="demo/PineMemo-cover.png" src="demo/PineMemo.mp4"></video>
+    <footer>
+      <span>逛展演示 · 默认静音</span>
+      <a href="demo/PineMemo.mp4" download>下载 MP4</a>
+    </footer>
+  </main>
+</body>
+</html>
